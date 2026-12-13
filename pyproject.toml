@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aluxurywatch"
+version = "1.0.0"
+description = "Official CLI, Python SDK and local MCP server for the AluxuryWatch store API: search the replica (not original) watch catalog, read options and prices in ILS, build a checkout link."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "AluxuryWatch", email = "Support@AluxuryWatch.com" }]
+keywords = ["aluxurywatch", "aluxurywatches", "cli", "sdk", "mcp", "mcp-server", "api-client", "replica-watches", "israel"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Environment :: Console",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://aluxurywatches.com/developers/cli"
+Documentation = "https://aluxurywatches.com/developers"
+Repository = "https://github.com/aluxurywatch/aluxurywatch-python"
+Issues = "https://github.com/aluxurywatch/aluxurywatch-python/issues"
+
+[project.scripts]
+aluxurywatch = "aluxurywatch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
